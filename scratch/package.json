@@ -1,0 +1,20 @@
+{
+  "name": "smart-account-poc",
+  "version": "1.0.0",
+  "description": "Proof of concept for Account Abstraction (ERC-4337 style) with SmartAccount, EntryPoint, Paymaster, and WalletFactory.",
+  "main": "scripts/full-deploy.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/full-deploy.js --network localhost",
+    "userop": "npx hardhat run scripts/handleUserOp.js --network localhost"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.17.0"
+  },
+  "dependencies": {
+    "ethers": "^6.6.2"
+  }
+} 

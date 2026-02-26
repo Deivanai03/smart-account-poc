@@ -1,0 +1,149 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/home/blockchain/smart-account-poc/scratch/contracts/EntryPoint.sol": {
+      "lastModificationDate": 1752152474990,
+      "contentHash": "a6b28373fd014f53b3ada57e701bd7e2",
+      "sourceName": "contracts/EntryPoint.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "EntryPoint",
+        "IPaymaster",
+        "ISmartAccount"
+      ]
+    },
+    "/home/blockchain/smart-account-poc/scratch/contracts/PayMaster.sol": {
+      "lastModificationDate": 1752135051778,
+      "contentHash": "12d361e5aedd6f5eff6f24714ed30ac5",
+      "sourceName": "contracts/PayMaster.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "PayMaster"
+      ]
+    },
+    "/home/blockchain/smart-account-poc/scratch/contracts/SmartAccount.sol": {
+      "lastModificationDate": 1752152189615,
+      "contentHash": "3e7a752982001520986877eae383dd06",
+      "sourceName": "contracts/SmartAccount.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "SmartAccount"
+      ]
+    },
+    "/home/blockchain/smart-account-poc/scratch/contracts/WalletFactory.sol": {
+      "lastModificationDate": 1752152191183,
+      "contentHash": "5b583c29b770a1f8c8311979964fc92e",
+      "sourceName": "contracts/WalletFactory.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./SmartAccount.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "WalletFactory"
+      ]
+    }
+  }
+}
